@@ -1,0 +1,9 @@
+{
+  "id": "local-svg-blocks",
+  "name": "Local SVG Blocks",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "将 svg 代码块显示为本地静态图片，文字颜色跟随主题。",
+  "author": "Local",
+  "isDesktopOnly": false
+}
